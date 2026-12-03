@@ -10,6 +10,9 @@ Para abrir a demonstração interativa da garrafa, execute:
 ./simular.sh
 ```
 
+- Link para o simulador 3D: https://rianerick.github.io/AquaRemind/3d/
+- Link para o projeto no site wokwi: https://wokwi.com/projects/481085184452521985
+
 O painel permite simular goles de 200 ml, reabastecimento, intervalos de 30/40/60 minutos, avanço do tempo, soneca, temperatura e a meta diária de 2 litros. O modo apresentação acelera o relógio para que cada segundo represente um minuto.
 
 ## O que já está implementado
